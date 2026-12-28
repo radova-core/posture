@@ -1,0 +1,1 @@
+document.addEventListener("click",e=>{const t=e.target.closest("#vuln-toggle");if(!t)return;const n=document.getElementById("security-update-list");if(!n)return;const s=n.classList.toggle("hidden");t.setAttribute("aria-expanded",String(!s))})
